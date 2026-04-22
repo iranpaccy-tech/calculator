@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eeeeee;
+}
+
+
+.header {
+    background: #160b63;
+    color: white;
+    text-align: center;
+    padding: 50px 20px 80px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+
+.container {
+    background: #f7f7f7;
+    width: 75%;
+    max-width: 850px;
+    
+    margin: -50px auto;
+    padding: 25px 30px;
+    border-radius: 2px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+
+.field {
+    flex: 1;
+}
+
+.field label {
+    display: block;
+    font-size: 11px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    background: #e9e9e9;
+    font-size: 13px;
+}
+
+
+.bottom-row {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    background: #160b63;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2416a3;
+}
+
+
+.result-box {
+    text-align: right;
+}
+
+.result-box small {
+    font-size: 11px;
+    color: #555;
+}
+
+.result-box div {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 5px;
+}
